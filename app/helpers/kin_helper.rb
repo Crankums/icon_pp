@@ -1,0 +1,2 @@
+module KinHelper
+end

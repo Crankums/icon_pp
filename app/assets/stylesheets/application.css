@@ -1,0 +1,81 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+
+/* Custom styles for ICON RPG Kins */
+.kin-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  border: 2px solid #dee2e6;
+}
+
+.kin-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.kin-image {
+  max-height: 200px;
+  width: auto;
+  object-fit: contain;
+  transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.kin-image.clickable {
+  cursor: pointer;
+}
+
+.kin-image.clickable:hover {
+  transform: scale(1.02);
+}
+
+.card-img-top-container {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-bottom: 1px solid #dee2e6;
+}
+
+.kin-card .card-title {
+  color: #495057;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.kin-card .card-text {
+  color: #6c757d;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.kin-description-placeholder {
+  font-style: italic;
+  color: #adb5bd;
+  padding: 1rem 0;
+}
+
+.kin-description {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .kin-image {
+    max-height: 150px;
+  }
+}
